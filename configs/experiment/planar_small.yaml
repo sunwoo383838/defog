@@ -1,0 +1,13 @@
+# @package _global_
+defaults:
+  - planar
+  - _self_
+general:
+  name: 'planar_small'
+  wandb: 'disabled'
+train:
+  precision: 'bf16-mixed'
+model:
+  n_layers: 4
+  hidden_mlp_dims: { 'X': 128, 'E': 64, 'y': 128 }
+  hidden_dims: { 'dx': 128, 'de': 32, 'dy': 32, 'n_head': 4, 'dim_ffX': 256, 'dim_ffE': 64, 'dim_ffy': 128 }

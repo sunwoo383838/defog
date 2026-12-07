@@ -1,0 +1,17 @@
+n_epochs: 1000
+batch_size: 512
+lr: 0.0002
+clip_grad: null
+save_model: True
+num_workers: 0
+ema_decay: 0
+progress_bar: false
+weight_decay: 1e-12
+optimizer: adamw
+seed: 0
+
+time_distortion: "identity"
+precision: 32
+max_steps: -1
+ckpt_every_n_steps: 0
+score_stats: True

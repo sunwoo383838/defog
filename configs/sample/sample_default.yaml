@@ -1,0 +1,9 @@
+eta: 0.
+omega: 0.
+
+sample_steps: 1000
+time_distortion: "identity"
+search: False
+
+rdb: 'general'
+rdb_crit: dummy
